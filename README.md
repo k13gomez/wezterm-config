@@ -11,6 +11,7 @@ colors and the window while tmux handles tabs and splits.
 - `config/keys.lua` disables the default tab and window keybindings
   (spawn, switch, move, close tab; new window).
 - `config/window.lua` starts fullscreen and closes without a confirmation prompt.
+  It opens on the largest external screen if one is connected.
 
 ## Theme sync
 
