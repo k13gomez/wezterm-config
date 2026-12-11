@@ -4,6 +4,8 @@ local M = {}
 
 function M.apply_to_config(config)
   config.window_close_confirmation = 'NeverPrompt'
+  -- Simple fullscreen shifts down when the menu bar comes back on focus loss.
+  config.native_macos_fullscreen_mode = true
 
   wezterm.on('gui-startup', function(cmd)
     -- macOS names the laptop panel "Built-in ...". Any other screen is external.
